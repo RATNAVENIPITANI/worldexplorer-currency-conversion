@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>World Explorer</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+  .convert-btn {
+    background: rgb(6, 96, 129) !important;
+  }
+</style>
+
+</head>
+<body>
+ <body>
+  <div class="bubble-background">
+    <div class="bubble" style="left: 5%; animation-delay: 0ms;"></div>
+    <div class="bubble" style="left: 15%; animation-delay: 2ms;"></div>
+    <div class="bubble" style="left: 25%; animation-delay: 4s;"></div>
+    <div class="bubble" style="left: 75%; animation-delay: 5s;"></div>
+    <div class="bubble" style="left: 85%; animation-delay: 7ms;"></div>
+    <div class="bubble" style="left: 95%; animation-delay: 9ms;"></div>
+  </div>
+
+
+  <header>
+    
+    <h1>🌍 World Explorer</h1>
+    <p>Discover top countries for Indian travelers</p>
+
+  </header>
+
+  <section class="search-section">
+  <div class="search-row">
+    <input type="text" id="searchBox" placeholder="Search Country..." onkeyup="filterCountries()" />
+
+    <a href="currency/converter.html" class="convert-btn">💱 Currency Converter</a>
+  </div>
+</section>
+
+
+  
+
+  
+<main class="container">
+    <div class="card-grid">
+
+      <!-- Japan Card -->
+      <div class="country-card">
+        <img src="assets/japan-card.jpg" alt="Japan">
+        <div class="card-content">
+          <h3>Japan <span class="country-sub">Tokyo</span></h3>
+          <p><strong>Capital:</strong> Tokyo</p>
+          <p><strong>Population:</strong> 125.8 million</p>
+          <p><strong>Currency:</strong> Japanese Yen (JPY)</p>
+          <p>Land of the rising sun, where ancient traditions blend seamlessly with cutting-edge technology.</p>
+          <p><strong>Top Attractions:</strong> </p>
+          <div class="attractions">
+        <span>Mount Fuji</span>
+        <span>Tokyo Tower</span>
+        <span>Kyoto Temples</span>
+      </div>
+          <a href="country/japan.php" class="explore-btn">Explore Japan</a>
+        </div>
+      </div>
+
+      <!-- France Card -->
+      <div class="country-card">
+        <img src="assets/france-card.jpg" alt="France">
+        <div class="card-content">
+          <h3>France <span class="country-sub">Paris</span></h3>
+          <p><strong>Capital:</strong> Paris</p>
+          <p><strong>Population:</strong> 67.4 million</p>
+          <p><strong>Currency:</strong> Euro (EUR)</p>
+          <p>The epitome of elegance, culture, and cuisine.</p>
+          <p><strong>Top Attractions:</strong> 
+          <div class="attractions">
+        <span>Eiffel Tower</span>
+        <span>Louvre</span>
+        <span>Notre-Dame</span>
+      </div>
+          <a href="country/france.php" class="explore-btn">Explore France</a>
+        </div>
+      </div>
+
+      <!-- Thailand Card -->
+      <div class="country-card">
+        <img src="assets/thailand-card.jpg" alt="Thailand">
+        <div class="card-content">
+          <h3>Thailand <span class="country-sub">Bangkok</span></h3>
+          <p><strong>Capital:</strong> Bangkok</p>
+          <p><strong>Population:</strong> 69.8 million</p>
+          <p><strong>Currency:</strong> Thai Baht (THB)</p>
+          <p>The Land of Smiles with tropical beauty, rich culture, and incredible food.</p>
+          <p><strong>Top Attractions:</strong> </p>
+          <div class="attractions">
+        <span>Grand palace</span>
+        <span>Phi phi islands</span>
+        <span>chai Mai Temples</span>
+      </div>
+          <a href="country/thailand.php" class="explore-btn">Explore Thailand</a>
+        </div>
+      </div>
+
+      <!-- Add more cards for UK, Australia, Brazil similarly -->
+        <!-- UNITED KINGDOM -->
+  <div class="country-card">
+    <img src="assets/uk-card.jpg" alt="United Kingdom">
+    <div class="card-content">
+      <h2>United Kingdom <span>London</span></h2>
+      <p><strong>📍 Capital:</strong> London</p>
+      <p><strong>👥 Population:</strong> 67.3 million</p>
+      <p><strong>💱 Currency:</strong> British Pound (GBP)</p>
+      <p>A realm of royal heritage, literary legends, and timeless elegance.</p>
+      <p><strong>🏛 Top Attractions:</strong></p>
+      <div class="attractions">
+        <span>Big Ben</span>
+        <span>Buckingham Palace</span>
+        <span>Tower Bridge</span>
+      </div>
+      <a href="country/uk.php" class="explore-btn">Explore United Kingdom</a>
+    </div>
+  </div>
+
+  <!-- AUSTRALIA -->
+  <div class="country-card">
+    <img src="assets/australia-card.jpg" alt="Australia">
+    <div class="card-content">
+      <h2>Australia <span>Canberra</span></h2>
+      <p><strong>📍 Capital:</strong> Canberra</p>
+      <p><strong>👥 Population:</strong> 25.7 million</p>
+      <p><strong>💱 Currency:</strong> Australian Dollar (AUD)</p>
+      <p>Land of diverse landscapes and unique wildlife.</p>
+      <p><strong>🏛 Top Attractions:</strong></p>
+      <div class="attractions">
+        <span>Sydney Opera House</span>
+        <span>Great Barrier Reef</span>
+        <span>Uluru</span>
+      </div>
+      <a href="country/australia.php" class="explore-btn">Explore Australia</a>
+    </div>
+  </div>
+
+  <!-- BRAZIL -->
+  <div class="country-card">
+    <img src="assets/brazil-card.jpg" alt="Brazil">
+    <div class="card-content">
+      <h2>Brazil <span>Brasília</span></h2>
+      <p><strong>📍 Capital:</strong> Brasília</p>
+      <p><strong>👥 Population:</strong> 215.3 million</p>
+      <p><strong>💱 Currency:</strong> Brazilian Real (BRL)</p>
+      <p>A vibrant nation of samba, soccer, and natural wonders.</p>
+      <p><strong>🏛 Top Attractions:</strong></p>
+      <div class="attractions">
+        <span>Christ the Redeemer</span>
+        <span>Copacabana Beach</span>
+        <span>Amazon Rainforest</span>
+      </div>
+      <a href="country/brazil.php" class="explore-btn">Explore Brazil</a>
+    </div>
+
+    </div>
+  </main>
+  <script src="js/main.js"></script>
+  <footer>
+    <p>© 2025 Rupee Explorer | All rights reserved</p>
+  </footer>
+</body>
+</html>
